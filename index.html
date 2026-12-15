@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050710">
+  <meta name="description" content="AxonQuay is a browser for Mac, iPhone and iPad. Choose ChatGPT, Gemini, Grok or Muse and review the actions your assistant suggests.">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <title>AxonQuay — One browser. Your choice of AI.</title>
+  <link rel="icon" type="image/png" href="axonquay.png">
+  <link rel="preload" as="image" href="silk.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+    <defs>
+      <symbol viewBox="0 0 24 24" id="apple"><path fill="currentColor" stroke="none" d="M17.1 1.2c.15 1.18-.39 2.52-1.21 3.41-.8.91-2.01 1.61-3.27 1.52-.16-1.15.4-2.47 1.15-3.3.81-.91 2.21-1.58 3.33-1.63Zm3.53 15.88c-.46 1.04-.69 1.51-1.26 2.41-.82 1.26-1.99 3.14-3.42 3.18-1.35.02-1.71-.91-3.57-.9-1.86.01-2.27.92-3.62.9-1.45-.04-2.56-1.74-3.37-3C3 15.93 2.75 11.53 4.18 9.3c1.02-1.58 2.63-2.5 4.14-2.5 1.55 0 2.54.85 3.81.85 1.23 0 1.96-.85 3.79-.85 1.35 0 2.79.75 3.79 2.06-3.33 1.82-2.85 6.53.92 8.22Z"/></symbol>
+      <symbol viewBox="0 0 24 24" id="play"><path fill="currentColor" stroke="none" d="M6.6 4.6a1.1 1.1 0 0 1 1.66-.95l12 7.4a1.1 1.1 0 0 1 0 1.9l-12 7.4a1.1 1.1 0 0 1-1.66-.95Z"/></symbol>
+      <symbol viewBox="0 0 24 24" id="panel"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M14.5 4v16m3-12h1.8m-1.8 3h1.8"/></symbol>
+      <symbol viewBox="0 0 24 24" id="head"><circle cx="12" cy="8.3" r="4.1"/><path d="M4 21c0-5.2 3.7-7.1 8-7.1s8 1.9 8 7.1"/></symbol>
+      <symbol viewBox="0 0 24 24" id="review"><path d="M22 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h7M2 9h14m-11-2.5h.5m2.1 0h.5m5.5 10.6 2.6 2.6 5.8-6.2"/></symbol>
+      <symbol viewBox="0 0 24 24" id="lock"><rect x="5.4" y="10.7" width="13.2" height="10" rx="2.3"/><path d="M8 10.7v-3a4 4 0 0 1 8 0v3"/></symbol>
+      <symbol viewBox="0 0 24 24" id="task"><path d="M12 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6M17.5 3v6M14.5 6h6"/></symbol>
+      <symbol viewBox="0 0 24 24" id="check"><path d="m5 12 4.6 4.6L19 7"/></symbol>
+      <symbol viewBox="0 0 24 24" id="close"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol viewBox="0 0 24 24" id="down"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol viewBox="0 0 24 24" id="peak"><path d="m1 19 8.5-15L18 19H1Zm11.5-9L16 5l7 14h-5M7 9l3 2 2-2"/></symbol>
+      <symbol viewBox="0 0 24 24" id="spark"><path d="M10.4 4c-.9 6.4-1.9 7.5-8.2 8.4 6.3.9 7.3 2 8.2 8.4.9-6.4 2-7.5 8.4-8.4-6.4-.9-7.5-2-8.4-8.4ZM18.5 1.8v6M15.5 4.8h6"/></symbol>
+      <symbol viewBox="0 0 24 24" id="walk"><path d="M4 19h13a3.5 3.5 0 1 0 0-7H7a3.5 3.5 0 0 1 0-7h10"/><circle cx="19" cy="5" r="2"/><circle cx="4" cy="19" r="2" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+  <header class="mast wrap">
+    <a class="brand" href="#top"><img src="axonquay.png" width="44" height="44" alt="">AxonQuay</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="#demo">Browser Control</a>
+      <a href="#guide">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="mast-actions">
+      <a href="#beta" class="button small">Get AxonQuay</a>
+      <button hidden class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="showcase">
+      <section class="intro" aria-labelledby="title">
+        <h1 id="title">One browser.<br><span>Your choice of AI.</span></h1>
+        <p>Browse with ChatGPT, Gemini, Grok or Muse in the sidebar. <br>Review each action before your assistant takes it.</p>
+        <div class="calls">
+          <a href="https://testflight.apple.com/join/FGEwGWwM" class="button primary" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#apple"/></svg>Join the free beta</a>
+          <a class="button secondary" href="#demo" id="try"><svg aria-hidden="true"><use href="#play"/></svg>Try the demo</a>
+        </div>
+        <p class="platforms">Apple silicon Mac, iPhone and iPad</p>
+      </section>
+
+      <section id="demo" class="product" aria-label="Interactive Browser Control demo">
+        <div class="glass">
+          <div class="window">
+            <div class="toolbar">
+              <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="location"><svg aria-hidden="true"><use href="#lock"/></svg><span id="address">fieldnotes.example/norway</span></div>
+              <div class="demo-label">Interactive demo</div>
+            </div>
+            <div class="workspace">
+              <div class="browser">
+                <div class="tabs" aria-label="Sample tabs">
+                  <button class="tab" id="original-tab" aria-pressed="true" aria-controls="original"><svg aria-hidden="true"><use href="#peak"/></svg><span>The Norwegian fjords</span></button>
+                  <button class="tab" id="walk-tab" aria-pressed="false" aria-controls="walks" hidden><svg aria-hidden="true"><use href="#walk"/></svg><span>Walking guide</span></button>
+                  <button id="close-tab" aria-label="Close walking guide" title="Close walking guide" hidden><svg aria-hidden="true"><use href="#close"/></svg></button>
+                </div>
+                <div class="page">
+                  <article id="original" aria-labelledby="fjord-title">
+                    <div class="publication"><svg aria-hidden="true"><use href="#peak"/></svg>Fieldnotes</div>
+                    <div class="editorial">
+                      <p>Norway &nbsp;·&nbsp; Travel journal</p>
+                      <h2 id="fjord-title">The Norwegian<br>fjords</h2>
+                    </div>
+                  </article>
+                  <article id="walks" aria-labelledby="walk-title" hidden>
+                    <div class="publication"><svg aria-hidden="true"><use href="#peak"/></svg>Fieldnotes</div>
+                    <div class="editorial">
+                      <p>Norway &nbsp;·&nbsp; Walking guide</p>
+                      <h2 id="walk-title">A walk along<br>the water</h2>
+                      <div class="route"><svg aria-hidden="true"><use href="#walk"/></svg>Village quay to the pine ridge</div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <aside class="assistant" aria-labelledby="control-title">
+                <div class="panel-head">
+                  <h2 id="control-title"><svg aria-hidden="true"><use href="#panel"/></svg>Browser Control</h2>
+                  <button id="reset" title="Reset demo">Reset</button>
+                </div>
+                <div class="messages">
+                  <label class="chooser">
+                    <span class="sr">Choose a sample assistant</span>
+                    <svg class="spark" aria-hidden="true"><use href="#spark"/></svg>
+                    <select id="assistant">
+                      <option>ChatGPT</option>
+                      <option>Gemini</option>
+                      <option>Grok</option>
+                      <option>Muse</option>
+                    </select>
+                    <svg aria-hidden="true"><use href="#down"/></svg>
+                  </label>
+                  <p class="prompt">Open the walking guide in a new tab.</p>
+                  <div class="decision" role="status" aria-live="polite" aria-atomic="true">
+                    <div class="decision-title">
+                      <svg aria-hidden="true"><use id="state-icon" href="#task"/></svg>
+                      <h3 id="action-title">Proposed action</h3>
+                    </div>
+                    <p id="action-info">ChatGPT wants to open a new tab.</p>
+                    <div class="url" id="action-url">fieldnotes.example/norway/walks</div>
+                  </div>
+                  <div class="choices" id="options">
+                    <button id="run">Run action</button>
+                    <button id="decline">Decline</button>
+                  </div>
+                  <button id="again" hidden>Try again</button>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+        <p class="note">Try switching assistants, then run or decline the sample action. This demo stays on the page.</p>
+        <noscript><p>Enable JavaScript to try the interactive demo.</p></noscript>
+      </section>
+    </div>
+
+    <section class="section inner guide" id="guide" aria-labelledby="guide-title">
+      <div class="section-heading">
+        <p class="eyebrow">How it works</p>
+        <h2 id="guide-title">From a question <br>to an action.</h2>
+        <div class="device-toggle" role="group" aria-label="Choose your device">
+          <button data-device="mac" aria-pressed="true">Mac</button>
+          <button data-device="ipad" aria-pressed="false">iPad</button>
+          <button data-device="iphone" aria-pressed="false">iPhone</button>
+        </div>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="step-icon"><svg aria-hidden="true"><use href="#head"/></svg></div>
+          <h3>Choose your assistant</h3>
+          <p id="account" aria-live="polite">Open Browser Control from the AxonQuay menu. Choose an assistant, select Account and sign in with your provider.</p>
+        </li>
+        <li>
+          <div class="step-icon"><svg aria-hidden="true"><use href="#panel"/></svg></div>
+          <h3>Give it a task</h3>
+          <p>Try “Find the references on this page.” Open the task in your assistant, insert it into the conversation and send it when you’re ready.</p>
+        </li>
+        <li>
+          <div class="step-icon"><svg aria-hidden="true"><use href="#review"/></svg></div>
+          <h3>Review the next step</h3>
+          <p>Choose <strong>Use reply</strong> to bring the proposal back to Browser Control. Select <strong>Run action</strong> to go ahead or <strong>Decline</strong> to leave the page as it is.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section inner faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-heading"><p class="eyebrow">FAQ</p><h2 id="faq-title">Common <br>questions.</h2></div>
+      <div class="answers">
+        <details>
+          <summary>What can the assistant do in my browser?</summary>
+          <p>In Account mode, your assistant can propose actions such as opening or switching tabs, reading a page, following links and typing into forms. You review each action. Some fields and permission prompts need your direct input.</p>
+        </details>
+        <details>
+          <summary>Do I need a separate AI subscription?</summary>
+          <p>You use your own ChatGPT, Gemini, Grok or Muse account. Your provider’s usual access rules and usage limits apply. Account mode doesn’t require a developer API key.</p>
+        </details>
+        <details>
+          <summary>Why does the assistant ask me to sign in again?</summary>
+          <p>Your chat inside AxonQuay can have a different session from Safari or another browser. Sign in from Browser Control. If your provider blocks sign-in inside the app, use a supported alternative or copy your task into your usual chat and bring the reply back manually.</p>
+        </details>
+        <details>
+          <summary>What information goes to my AI provider?</summary>
+          <p>In Account mode, the provider receives the task and any page information or results you send into the conversation. Review the message first and leave out passwords, private documents and personal details.</p>
+        </details>
+        <details>
+          <summary>What does the beta cost?</summary>
+          <p>AxonQuay is free to test through TestFlight. Any AI provider subscriptions or API costs are separate. You can send feedback from TestFlight as features change.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="beta" id="beta" aria-labelledby="beta-title">
+      <div class="wrap">
+        <img src="axonquay.png" width="64" height="64" alt="">
+        <h2 id="beta-title">Try AxonQuay.</h2>
+        <p>Open the beta invitation on your Apple silicon Mac, iPhone or iPad. Follow Apple’s steps to install TestFlight and accept the invitation.</p>
+        <a class="button primary" href="https://testflight.apple.com/join/FGEwGWwM" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#apple"/></svg>Join on TestFlight</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="axonquay.png" width="34" height="34" alt="">AxonQuay</a>
+    <div><a href="#demo">Demo</a><a href="#guide">How it works</a><a href="#faq">FAQ</a></div>
+  </footer>
+</body>
+</html>
