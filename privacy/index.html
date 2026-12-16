@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050710">
+  <meta name="description" content="Privacy policy for the AxonQuay browser app for iPhone and iPad.">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy Policy — AxonQuay</title>
+  <link rel="icon" type="image/png" href="/axonquay.png">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    main.policy{width:min(87.5%,820px);margin:2rem auto 4rem;line-height:1.65;color:#d5daea}
+    .policy h1{font-size:clamp(2.2rem,5vw,3.2rem);letter-spacing:-.04em;color:var(--white);margin-bottom:.4rem}
+    .policy h2{font-size:1.35rem;letter-spacing:-.02em;color:var(--white);margin-top:2.4rem;margin-bottom:.6rem}
+    .policy p,.policy ul{margin:0 0 1rem}
+    .policy ul{padding-left:1.3rem}
+    .policy li{margin-bottom:.45rem}
+    .policy a{color:#8fd3ff;text-decoration:underline;text-underline-offset:3px}
+    .policy a:hover{color:#fff}
+    .policy .meta{color:var(--muted);font-size:.95rem}
+    .policy .summary{border:1px solid var(--line);border-radius:16px;padding:1rem 1.3rem;background:#ffffff06;margin-top:1.5rem}
+    .policy footer,.policy footer a{all:unset}
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a class="brand" href="/"><img src="/axonquay.png" width="44" height="44" alt="">AxonQuay</a>
+  </header>
+
+  <main id="main" class="policy">
+    <h1>Privacy Policy</h1>
+    <p class="meta">AxonQuay for iPhone and iPad (com.dimineuro.browser, version 1.5.6)<br>Effective date: 16 December 2026</p>
+
+    <div class="summary">
+      <p><strong>In short:</strong> AxonQuay has no developer account, no analytics and no tracking. Your browsing data stays on your device. Information leaves your device only when you use an AI feature, and then it goes to the AI service you chose.</p>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>AxonQuay is developed by Dimitri Romanov in the United Kingdom. For privacy questions, email <a href="mailto:dimi@dimineuro.com">dimi@dimineuro.com</a>.</p>
+
+    <h2>2. Browsing data on your device</h2>
+    <p>AxonQuay stores the following on your device so the browser works:</p>
+    <ul>
+      <li>your open tabs and their addresses, so they can be restored;</li>
+      <li>cookies, caches and other website data kept by the built-in WebKit browser engine, including separate sign-in data for each AI website you use in the sidebar;</li>
+      <li>files you download, saved in the app’s Downloads folder;</li>
+      <li>your settings, such as your chosen assistant and Pro preferences;</li>
+      <li>routines, tab groups and other Pro settings, if you use them.</li>
+    </ul>
+    <p>This data is not sent to the developer. AxonQuay does not sync it to its own servers, and it has no separate browsing history or bookmarks feature. You can remove tabs by closing them, delete downloads in the Files app, and remove all app data by deleting AxonQuay. Websites you visit receive your requests directly and handle data under their own privacy policies.</p>
+
+    <h2>3. AI services</h2>
+    <p>You can use ChatGPT, Grok, Gemini, Muse and Cursor with AxonQuay in two ways.</p>
+    <ul>
+      <li><strong>Signing in on the provider’s website.</strong> The sidebar shows the provider’s own site (ChatGPT, Grok, Gemini, Meta AI or Cursor). You sign in there directly. AxonQuay never collects or stores your passwords, one-time codes or cookies. When you start a task, AxonQuay prepares a message with your task and, as the task continues, results from the browser such as page text, tab titles and addresses, and screenshots. This message is placed in the provider’s chat, or copied to your clipboard on your device only, for you to send.</li>
+      <li><strong>Using your own API key.</strong> If you enter an API key, it is kept in the iOS Keychain on your device. Your task, and browser results such as page text and screenshots, are sent directly to that provider’s API together with your key. Requests to OpenAI are sent with storage turned off.</li>
+    </ul>
+    <p>In both cases, the information goes only to the provider you chose, and that provider handles it under its own privacy policy:</p>
+    <ul>
+      <li>ChatGPT (OpenAI): <a href="https://openai.com/policies/privacy-policy/">openai.com/policies/privacy-policy</a></li>
+      <li>Grok (xAI): <a href="https://x.ai/legal/privacy-policy">x.ai/legal/privacy-policy</a></li>
+      <li>Gemini (Google): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+      <li>Muse and Meta AI (Meta): <a href="https://www.meta.com/legal/privacy-policy/">meta.com/legal/privacy-policy</a></li>
+      <li>Cursor: <a href="https://cursor.com/privacy">cursor.com/privacy</a></li>
+    </ul>
+
+    <h2>4. Connecting your own AI app (the relay)</h2>
+    <p>“Connect an AI app” lets an AI app with a custom connector, such as ChatGPT or Grok, control AxonQuay while it is open on screen. It is off unless you turn it on. Requests and results, which can include tab titles and addresses, page text and screenshots, pass between your AI app and AxonQuay through the AxonQuay relay, a service hosted on Cloudflare.</p>
+    <p>The relay stores only SHA-256 hashes of the pairing secrets created on your device. Requests and results pass through it in memory and are not stored or logged by the relay. The device keeps its pairing secrets in the Keychain, and you can make a new connector address at any time, which stops the old one working. As the hosting provider, Cloudflare may process connection data such as IP addresses under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>. The AI app you connect handles what it receives under its own privacy policy.</p>
+
+    <h2>5. In-app purchases</h2>
+    <p>AxonQuay Pro is an optional subscription bought through Apple’s App Store using StoreKit. Apple handles the payment. The developer does not receive your payment card details. The app checks your purchase status with Apple to unlock Pro features. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+
+    <h2>6. Advertising</h2>
+    <p>AxonQuay currently shows no ads and contains no advertising SDK. If ads are added later, for example through Google AdMob, this policy will be updated before they appear, and your permission will be asked where required.</p>
+
+    <h2>7. Analytics and tracking</h2>
+    <p>AxonQuay contains no analytics or tracking SDK. Its privacy manifest declares that the app does not track you.</p>
+
+    <h2>8. Permissions</h2>
+    <p>A website you visit can ask to use the camera or microphone. iOS asks for your permission first, and you can change it in Settings.</p>
+
+    <h2>9. Children</h2>
+    <p>AxonQuay is rated 16+ on the App Store and is not directed at children. The developer does not knowingly collect personal information from children.</p>
+
+    <h2>10. Data retention</h2>
+    <p>Data on your device stays there until you delete it or delete the app. The developer does not keep a copy. The relay keeps the hashes of your pairing secrets while your pairing exists. AI providers keep data under their own policies.</p>
+
+    <h2>11. Your rights</h2>
+    <p>Under UK data protection law, including the UK GDPR, you have rights to access, correct, delete, restrict or object to the use of your personal data, and to data portability. Because the developer does not collect your browsing or AI data, requests about data held by an AI provider should go to that provider. You can contact the developer using the email below, and you can complain to the UK Information Commissioner’s Office (<a href="https://ico.org.uk/">ico.org.uk</a>).</p>
+
+    <h2>12. Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+    <h2>13. Contact</h2>
+    <p>Dimitri Romanov<br>Email: <a href="mailto:dimi@dimineuro.com">dimi@dimineuro.com</a></p>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="/"><img src="/axonquay.png" width="34" height="34" alt="">AxonQuay</a>
+    <div><a href="/privacy/">Privacy</a><span style="color:#bdc4d9;font-size:.96rem">© 2026 Axon Quay</span></div>
+  </footer>
+</body>
+</html>
